@@ -1,32 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My Cure Clinic</title>
   <link rel="stylesheet" href="login.css">
 </head>
 <body>
-  <div class="main">
-    <section class="login-card">
-      <h2 class="login-title">Login</h2>
-      <p class="msg">Welcome back! Please login to your account</p>
-      <form>
-        <div class="form">
-          <p>Email</p>
-          <input type="email" id="login-email" class="form-input" placeholder="Enter your email"/>
-        </div>
-        <div class="form">
-          <p>Password</p>
-          <input type="password" id="login-password" class="form-input" placeholder="Enter your password"/>
-        </div>
-        <p class="form-message"></p>
-        <button type="submit" class="btn">Login</button>
-      </form>
-      <p> Don’t have an account?<a href="/loginpages/signup.html">Sign up</a>
-      </p>
-    </section>
-  </div>
+  <main>
+    <h1>Login</h1>
+    <p id="msg">Welcome back user Login to your account!</p>
+    <div class="input">
+      <p id="mail">Email<p>
+      <input type="email" id="e-mail" placeholder="Enter your email">
+    </div>
+    <div class="input">
+      <p id="pass">Password</p>
+      <input type="password" id="passw" placeholder="Enter your password">
+    </div>
+    <button class="btn" onclick="validate()">Login</button>
+    <div class="form-message">
+      <p id="c-msg"></p>
+    </div>
+    <div class="auth-link">
+      <p>Don't have an account?</p>
+      <p id="link"><a href="signup.html">Signup</a> </p>
+    </div>
+  </main>
 </body>
 <script src="login.js"></script>
 </html>
